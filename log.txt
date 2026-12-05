@@ -1,0 +1,11 @@
+Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit natus, necessitatibus enim libero fuga accusantium minus assumenda itaque consequatur cumque obcaecati quisquam dolore quidem consequuntur placeat odit totam veritatis doloribus recusandae ut. Eaque nam explicabo odit ad molestiae, blanditiis tempora architecto, vel voluptatem tempore temporibus veniam porro, sequi voluptate vitae unde voluptates pariatur sed? Iusto necessitatibus, assumenda officiis distinctio odit animi optio totam ut sit, minus, ducimus temporibus inventore? Accusantium, magnam rem deleniti aperiam itaque sed placeat voluptatum cumque vel eaque aliquid, odio ea, voluptatibus unde sequi ut!
+
+
+
+
+
+
+Encapsulation is like wrapping a gift.The data is the gift and the methods that operate on the data are the wrapping.The goal of encapsulation is to hide the implementation details of the data 
+
+
+Python
